@@ -188,10 +188,9 @@ génération et le temps d'inférence de l'application sur CPU n'ont pas été m
 
 ## 10. Application
 
-Image normale du test :
+Exemple de fonctionnement sur `train/good/234.png`, une image **de la partition d'entraînement** : ces
+captures illustrent l'interface et ne constituent pas une évaluation.
 
-![Image conforme](captures/conforme.png)
+![Envoi d'une image](captures/application_image.png)
 
-Image défectueuse du test :
-
-![Image défectueuse](captures/defectueux.png)
+![Avis des trois modèles et validation humaine](captures/application_resultat.png)
