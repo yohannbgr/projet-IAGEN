@@ -19,12 +19,7 @@ Le notebook de départ du cours a été lu, sans reprise directe de son code.
 
 ## Outils d'IA
 
-**Claude (Anthropic)** a été utilisé de façon importante :
-
-- proposition du plan et du protocole expérimental ;
-- écriture du code des notebooks, des modules, de l'application et des tests ;
-- aide à l'interprétation des résultats et aux choix de réglages ;
-- rédaction du README, du rapport technique, du schéma et de cette déclaration.
+**Claude (Anthropic)** a été utilisé
 
 **Ce que j'ai fait** : exécution des expériences dans Google Colab, examen visuel des images synthétiques,
 validation des réglages, relecture du rapport généré et lancement de l'application.
