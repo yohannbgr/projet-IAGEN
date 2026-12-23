@@ -185,3 +185,13 @@ génération et le temps d'inférence de l'application sur CPU n'ont pas été m
 3. Fixer le critère d'examen visuel par écrit avant de regarder les images, idéalement avec deux relecteurs.
 4. Améliorer d'abord les défauts fins (coupures) avant tout nouvel essai avec la diffusion.
 5. Garder une validation humaine pour les décisions et pour tout texte produit par un modèle de langage.
+
+## 10. Application
+
+Image normale du test :
+
+![Image conforme](captures/conforme.png)
+
+Image défectueuse du test :
+
+![Image défectueuse](captures/defectueux.png)
