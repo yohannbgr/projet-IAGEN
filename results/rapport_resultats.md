@@ -77,4 +77,4 @@
 - Données MVTec AD sous licence CC BY-NC-SA 4.0 : usage non commercial.
 - Note de l'auteur : Le test a été ouvert deux fois. Le scénario reel_vae a été réentraîné entre les deux : son écart d'AUROC, dont l'intervalle contenait zéro à la première ouverture, ne le contient plus à la seconde. Ce résultat n'est pas robuste.
 - Note de l'auteur : Le gain de précision de reel_diffusion_sans_echecs, significatif à la première ouverture, ne l'est plus après correction de la liste des échecs (+0,0353, intervalle contenant zéro).
-- Note de l'auteur : La synthèse par Qwen2.5-1.5B-Instruct a ete évaluée puis écartée : aucune phrase retenue après relecture (absence de citations au premier essai, erreurs de sens au second). Une phrase aux chiffres exacts mais au sens faux avait passé le controle automatique.
+- Note de l'auteur : La synthèse par Qwen2.5-1.5B-Instruct a été évaluée puis écartée : aucune phrase retenue après relecture (absence de citations au premier essai, erreurs de sens au second). Une phrase aux chiffres exacts mais au sens faux avait passé le contrôle automatique.

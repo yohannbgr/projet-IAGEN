@@ -1,0 +1,14 @@
+# Notebooks (Google Colab, GPU T4, Python 3.13.18). Versions relevées dans results/environment.json.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+scikit-learn==1.6.1
+# Versions non relevées dans les résultats :
+pandas
+pillow
+matplotlib
+psutil
+diffusers
+transformers
+accelerate
+lpips

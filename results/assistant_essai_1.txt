@@ -1,4 +1,12 @@
-Le scénario "reel_seul" a l'AUCO le plus élevé avec une précision de 94,7% et une faible fréquence d'alerte, tandis que le scénario "reel_diffusion" suit avec une moyenne de graines légèrement inférieure mais reste dans la zone de performance optimale pour l'AUCO. Le scénario "reel_vae", quant à lui, présente une précision encore plus élevée mais augmente significativement la fréquence d'alerte, ce qui peut être considéré comme inacceptable. [C07, C09, C15]
-Les scénarios de diffusion et de seul sont comparés pour quatre mesures (AUROC, rappel, précision et F1) avec des différences statistiquement significatives dans tous les cas, mais toutes ces différences se situent dans l'intervalle où le null-hypothèse est vraie, indiquant que les résultats ne sont pas suffisamment distincts pour être considérés comme significatifs au seuil de 95%. [C11, C12, C13, C14]
-Le scénario "reel_vae" présente des différences significatives (au moins -0,02) dans l'AUC, le rappel et la précision par rapport au scénario "reel_seul", mais ces différences ne sont pas significatives pour le F1-score. [C17, C18, C19, C20]
-Le coefficient de variance du F1 fluctue entre 0,917 et 1,000 selon les scénarios considérés. [C08, C10, C16]
+Synthèse :
+
+- Les scénarios reel_seul et reel_diffusion ont des performances similaires pour l'AUROC et le F1, avec une légère tendance vers une meilleure performance dans le premier cas.
+- Le scénario reel_vae présente des performances plus basiques que ceux-ci, avec des différences significatives entre les différents paramètres.
+- La précision est généralement élevée pour tous les scénarios, mais elle peut être inférieure au rappel dans certains cas.
+- L'intervalle de confiance autour du F1 est souvent inclusif de zéro, ce qui indique qu'il y a des variations importantes dans les résultats.
+
+Recommandations :
+
+- Pour les applications nécessitant une grande précision, il serait préférable de choisir le scénario reel_seul plutôt que celui reel_diffusion ou reel_vae.
+- Il serait utile de tester davantage de graines pour mieux comprendre les variations observées.
+- En particulier, le scénario reel_vae semble avoir des performances moins robustes, ce qui pourrait justifier sa sélection comme option ultime si nécessaire.
