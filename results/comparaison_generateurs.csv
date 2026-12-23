@@ -1,0 +1,17 @@
+generateur,kind,defect,lpips_normale,lpips_collage,duree_s
+VAE,controle,crack,0.069,0.176,0.059
+VAE,controle,cut,0.03,0.071,0.049
+VAE,controle,hole,0.028,0.046,0.046
+VAE,controle,print,0.046,0.186,0.053
+VAE,defaut,crack,0.12,0.181,0.066
+VAE,defaut,cut,0.046,0.078,0.051
+VAE,defaut,hole,0.054,0.024,0.044
+VAE,defaut,print,0.105,0.197,0.05
+diffusion,controle,crack,0.034,0.168,2.325
+diffusion,controle,cut,0.016,0.069,2.325
+diffusion,controle,hole,0.008,0.061,2.325
+diffusion,controle,print,0.025,0.183,2.325
+diffusion,defaut,crack,0.157,0.066,2.271
+diffusion,defaut,cut,0.049,0.045,2.271
+diffusion,defaut,hole,0.056,0.017,2.271
+diffusion,defaut,print,0.164,0.049,2.271

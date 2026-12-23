@@ -1,0 +1,6 @@
+,auroc,auroc,ap,ap,precision,precision,rappel,rappel,f1,f1,duree_s,duree_s,vram_pic_gio,vram_pic_gio
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+n_defauts,,,,,,,,,,,,,,
+4,0.995,0.004,0.983,0.016,0.936,0.063,0.956,0.038,0.946,0.05,81.144,0.509,1.15,0.001
+8,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,80.058,1.655,1.151,0.001
+20,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,80.062,0.729,1.151,0.001

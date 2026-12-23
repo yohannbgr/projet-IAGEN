@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "gpu": "Tesla T4",
+  "vram_totale_gio": 14.56,
+  "ram_totale_gio": 12.67
+}

@@ -1,0 +1,11 @@
+path,defect,label,erreurs,score
+test/good/020.png,good,0,6,0.38218543586113746
+test/cut/003.png,cut,1,5,0.26871152464976045
+test/good/005.png,good,0,5,0.3441780428496787
+test/crack/013.png,crack,1,3,0.4836620945634364
+test/good/006.png,good,0,3,0.18907753999989324
+test/good/037.png,good,0,2,0.0823037860776112
+test/crack/004.png,crack,1,1,0.49579545559432403
+test/crack/012.png,crack,1,1,0.8640905998541695
+test/cut/016.png,cut,1,1,0.661485712170039
+test/good/002.png,good,0,1,0.0727473694134157

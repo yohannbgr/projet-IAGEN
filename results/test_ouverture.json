@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-21T15:39:17.226893+00:00",
+    "scenarios": [
+      "reel_seul",
+      "reel_diffusion",
+      "reel_vae",
+      "reel_diffusion_sans_echecs",
+      "reel_vae_sans_echecs"
+    ],
+    "reouverture": false
+  },
+  {
+    "date": "2026-12-23T11:35:48.779521+00:00",
+    "scenarios": [
+      "reel_seul",
+      "reel_diffusion",
+      "reel_vae",
+      "reel_diffusion_sans_echecs",
+      "reel_vae_sans_echecs"
+    ],
+    "reouverture": true
+  }
+]

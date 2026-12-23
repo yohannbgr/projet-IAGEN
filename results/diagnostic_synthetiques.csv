@@ -1,0 +1,5 @@
+lot,mesure,crack,cut,hole,print
+diffusion,controles signales,0.07,0.08,0.03,0.0
+diffusion,defauts detectes,1.0,0.32,0.88,1.0
+vae,controles signales,0.64,0.17,0.37,0.12
+vae,defauts detectes,1.0,0.37,0.85,0.88

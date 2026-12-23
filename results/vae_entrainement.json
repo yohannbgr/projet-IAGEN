@@ -1,0 +1,29 @@
+{
+  "config": {
+    "steps": 6000,
+    "batch_size": 60,
+    "lr": 0.001,
+    "latent": 64,
+    "width": 32,
+    "beta": 1.0,
+    "warmup": 0.3,
+    "mask_weight": 10.0
+  },
+  "snapshots": [
+    1000,
+    3000,
+    6000
+  ],
+  "classes": [
+    "normal",
+    "crack",
+    "cut",
+    "hole",
+    "print"
+  ],
+  "seed": 0,
+  "patches_par_type": 400,
+  "n_patchs": 3200,
+  "duree_s": 551.258119402,
+  "vram_pic_gio": 1.273599624633789
+}

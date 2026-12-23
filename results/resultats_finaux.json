@@ -1,0 +1,523 @@
+{
+  "question": "Les données synthétiques améliorent-elles la détection sur des images réelles inédites ?",
+  "categorie": "hazelnut",
+  "defauts_reels_par_type": 1,
+  "taille_test": {
+    "defauts": 35,
+    "normales": 40
+  },
+  "scenarios_principaux": [
+    "reel_seul",
+    "reel_diffusion",
+    "reel_vae"
+  ],
+  "scenarios_secondaires": [
+    "reel_diffusion_sans_echecs",
+    "reel_vae_sans_echecs"
+  ],
+  "graines": [
+    0,
+    1,
+    2
+  ],
+  "config_detecteur": {
+    "image_size": 256,
+    "steps": 300,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "eval_every": 25,
+    "pretrained": true
+  },
+  "n_bootstrap": 2000,
+  "lots_synthetiques": {
+    "diffusion": {
+      "defauts": 100,
+      "controles": 100,
+      "defauts_rates": 9
+    },
+    "vae": {
+      "defauts": 100,
+      "controles": 100,
+      "defauts_rates": 14
+    }
+  },
+  "validation": {
+    "reel_diffusion": {
+      "auroc": 0.997,
+      "ap": 0.9885,
+      "precision": 0.9216,
+      "rappel": 1.0,
+      "f1": 0.9583,
+      "duree_s": 78.703
+    },
+    "reel_diffusion_sans_echecs": {
+      "auroc": 1.0,
+      "ap": 1.0,
+      "precision": 1.0,
+      "rappel": 1.0,
+      "f1": 1.0,
+      "duree_s": 72.7201
+    },
+    "reel_seul": {
+      "auroc": 0.9952,
+      "ap": 0.9828,
+      "precision": 0.9361,
+      "rappel": 0.9556,
+      "f1": 0.9455,
+      "duree_s": 78.8705
+    },
+    "reel_vae": {
+      "auroc": 0.9948,
+      "ap": 0.9828,
+      "precision": 0.94,
+      "rappel": 0.9778,
+      "f1": 0.9569,
+      "duree_s": 74.0638
+    },
+    "reel_vae_sans_echecs": {
+      "auroc": 0.9981,
+      "ap": 0.9934,
+      "precision": 0.9792,
+      "rappel": 0.9778,
+      "f1": 0.9778,
+      "duree_s": 78.2915
+    }
+  },
+  "test_par_graine": [
+    {
+      "scenario": "reel_seul",
+      "seed": 0,
+      "seuil": 0.0059,
+      "auroc": 0.9979,
+      "ap": 0.9977,
+      "precision": 0.9189,
+      "rappel": 0.9714,
+      "f1": 0.9444
+    },
+    {
+      "scenario": "reel_seul",
+      "seed": 1,
+      "seuil": 0.0165,
+      "auroc": 1.0,
+      "ap": 1.0,
+      "precision": 1.0,
+      "rappel": 1.0,
+      "f1": 1.0
+    },
+    {
+      "scenario": "reel_seul",
+      "seed": 2,
+      "seuil": 0.0103,
+      "auroc": 1.0,
+      "ap": 1.0,
+      "precision": 0.9211,
+      "rappel": 1.0,
+      "f1": 0.9589
+    },
+    {
+      "scenario": "reel_diffusion",
+      "seed": 0,
+      "seuil": 0.3972,
+      "auroc": 0.9964,
+      "ap": 0.9961,
+      "precision": 0.9189,
+      "rappel": 0.9714,
+      "f1": 0.9444
+    },
+    {
+      "scenario": "reel_diffusion",
+      "seed": 1,
+      "seuil": 0.2832,
+      "auroc": 0.9936,
+      "ap": 0.9942,
+      "precision": 0.9444,
+      "rappel": 0.9714,
+      "f1": 0.9577
+    },
+    {
+      "scenario": "reel_diffusion",
+      "seed": 2,
+      "seuil": 0.34,
+      "auroc": 0.9993,
+      "ap": 0.9992,
+      "precision": 1.0,
+      "rappel": 0.9143,
+      "f1": 0.9552
+    },
+    {
+      "scenario": "reel_vae",
+      "seed": 0,
+      "seuil": 0.6058,
+      "auroc": 0.99,
+      "ap": 0.9899,
+      "precision": 0.8919,
+      "rappel": 0.9429,
+      "f1": 0.9167
+    },
+    {
+      "scenario": "reel_vae",
+      "seed": 1,
+      "seuil": 0.2969,
+      "auroc": 0.9971,
+      "ap": 0.9968,
+      "precision": 0.9459,
+      "rappel": 1.0,
+      "f1": 0.9722
+    },
+    {
+      "scenario": "reel_vae",
+      "seed": 2,
+      "seuil": 0.7376,
+      "auroc": 0.985,
+      "ap": 0.9825,
+      "precision": 0.9412,
+      "rappel": 0.9143,
+      "f1": 0.9275
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "seed": 0,
+      "seuil": 0.1623,
+      "auroc": 1.0,
+      "ap": 1.0,
+      "precision": 1.0,
+      "rappel": 1.0,
+      "f1": 1.0
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "seed": 1,
+      "seuil": 0.3701,
+      "auroc": 1.0,
+      "ap": 1.0,
+      "precision": 1.0,
+      "rappel": 1.0,
+      "f1": 1.0
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "seed": 2,
+      "seuil": 0.4233,
+      "auroc": 0.9964,
+      "ap": 0.9958,
+      "precision": 0.9459,
+      "rappel": 1.0,
+      "f1": 0.9722
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "seed": 0,
+      "seuil": 0.6227,
+      "auroc": 0.9936,
+      "ap": 0.9919,
+      "precision": 0.9714,
+      "rappel": 0.9714,
+      "f1": 0.9714
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "seed": 1,
+      "seuil": 0.5726,
+      "auroc": 0.9964,
+      "ap": 0.996,
+      "precision": 0.9706,
+      "rappel": 0.9429,
+      "f1": 0.9565
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "seed": 2,
+      "seuil": 0.4708,
+      "auroc": 0.9971,
+      "ap": 0.9967,
+      "precision": 0.9459,
+      "rappel": 1.0,
+      "f1": 0.9722
+    }
+  ],
+  "test_intervalles": [
+    {
+      "scenario": "reel_seul",
+      "metrique": "auroc",
+      "valeur": 0.9993,
+      "ic_bas": 0.9971,
+      "ic_haut": 1.0,
+      "difference": 0.0,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0
+    },
+    {
+      "scenario": "reel_seul",
+      "metrique": "precision",
+      "valeur": 0.9467,
+      "ic_bas": 0.8943,
+      "ic_haut": 0.9907,
+      "difference": 0.0,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0
+    },
+    {
+      "scenario": "reel_seul",
+      "metrique": "rappel",
+      "valeur": 0.9905,
+      "ic_bas": 0.9714,
+      "ic_haut": 1.0,
+      "difference": 0.0,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0
+    },
+    {
+      "scenario": "reel_seul",
+      "metrique": "f1",
+      "valeur": 0.9678,
+      "ic_bas": 0.9366,
+      "ic_haut": 0.9952,
+      "difference": 0.0,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0
+    },
+    {
+      "scenario": "reel_diffusion",
+      "metrique": "auroc",
+      "valeur": 0.9964,
+      "ic_bas": 0.9876,
+      "ic_haut": 1.0,
+      "difference": -0.0029,
+      "diff_ic_bas": -0.0114,
+      "diff_ic_haut": 0.0019
+    },
+    {
+      "scenario": "reel_diffusion",
+      "metrique": "precision",
+      "valeur": 0.9545,
+      "ic_bas": 0.9049,
+      "ic_haut": 1.0,
+      "difference": 0.0078,
+      "diff_ic_bas": -0.0448,
+      "diff_ic_haut": 0.0598
+    },
+    {
+      "scenario": "reel_diffusion",
+      "metrique": "rappel",
+      "valeur": 0.9524,
+      "ic_bas": 0.8762,
+      "ic_haut": 1.0,
+      "difference": -0.0381,
+      "diff_ic_bas": -0.1143,
+      "diff_ic_haut": 0.0095
+    },
+    {
+      "scenario": "reel_diffusion",
+      "metrique": "f1",
+      "valeur": 0.9525,
+      "ic_bas": 0.9058,
+      "ic_haut": 0.986,
+      "difference": -0.0153,
+      "diff_ic_bas": -0.0637,
+      "diff_ic_haut": 0.0256
+    },
+    {
+      "scenario": "reel_vae",
+      "metrique": "auroc",
+      "valeur": 0.9907,
+      "ic_bas": 0.9762,
+      "ic_haut": 0.999,
+      "difference": -0.0086,
+      "diff_ic_bas": -0.0231,
+      "diff_ic_haut": -0.0002
+    },
+    {
+      "scenario": "reel_vae",
+      "metrique": "precision",
+      "valeur": 0.9263,
+      "ic_bas": 0.8521,
+      "ic_haut": 0.9902,
+      "difference": -0.0203,
+      "diff_ic_bas": -0.0887,
+      "diff_ic_haut": 0.0443
+    },
+    {
+      "scenario": "reel_vae",
+      "metrique": "rappel",
+      "valeur": 0.9524,
+      "ic_bas": 0.8857,
+      "ic_haut": 1.0,
+      "difference": -0.0381,
+      "diff_ic_bas": -0.1048,
+      "diff_ic_haut": 0.0095
+    },
+    {
+      "scenario": "reel_vae",
+      "metrique": "f1",
+      "valeur": 0.9388,
+      "ic_bas": 0.8872,
+      "ic_haut": 0.9811,
+      "difference": -0.029,
+      "diff_ic_bas": -0.0803,
+      "diff_ic_haut": 0.017
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "metrique": "auroc",
+      "valeur": 0.9988,
+      "ic_bas": 0.9957,
+      "ic_haut": 1.0,
+      "difference": -0.0005,
+      "diff_ic_bas": -0.0041,
+      "diff_ic_haut": 0.0024
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "metrique": "precision",
+      "valeur": 0.982,
+      "ic_bas": 0.9583,
+      "ic_haut": 1.0,
+      "difference": 0.0353,
+      "diff_ic_bas": -0.0078,
+      "diff_ic_haut": 0.0783
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "metrique": "rappel",
+      "valeur": 1.0,
+      "ic_bas": 1.0,
+      "ic_haut": 1.0,
+      "difference": 0.0095,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0286
+    },
+    {
+      "scenario": "reel_diffusion_sans_echecs",
+      "metrique": "f1",
+      "valeur": 0.9907,
+      "ic_bas": 0.9778,
+      "ic_haut": 1.0,
+      "difference": 0.023,
+      "diff_ic_bas": 0.0,
+      "diff_ic_haut": 0.0494
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "metrique": "auroc",
+      "valeur": 0.9957,
+      "ic_bas": 0.9867,
+      "ic_haut": 1.0,
+      "difference": -0.0036,
+      "diff_ic_bas": -0.0124,
+      "diff_ic_haut": 0.0007
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "metrique": "precision",
+      "valeur": 0.9627,
+      "ic_bas": 0.9028,
+      "ic_haut": 1.0,
+      "difference": 0.016,
+      "diff_ic_bas": -0.0273,
+      "diff_ic_haut": 0.0612
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "metrique": "rappel",
+      "valeur": 0.9714,
+      "ic_bas": 0.9238,
+      "ic_haut": 1.0,
+      "difference": -0.019,
+      "diff_ic_bas": -0.0762,
+      "diff_ic_haut": 0.019
+    },
+    {
+      "scenario": "reel_vae_sans_echecs",
+      "metrique": "f1",
+      "valeur": 0.9667,
+      "ic_bas": 0.9265,
+      "ic_haut": 0.9953,
+      "difference": -0.0011,
+      "diff_ic_bas": -0.0362,
+      "diff_ic_haut": 0.0313
+    }
+  ],
+  "test_rappel_par_type": {
+    "crack": {
+      "reel_seul": 1.0,
+      "reel_diffusion": 0.93,
+      "reel_vae": 0.89,
+      "reel_diffusion_sans_echecs": 1.0,
+      "reel_vae_sans_echecs": 0.93
+    },
+    "cut": {
+      "reel_seul": 0.96,
+      "reel_diffusion": 0.88,
+      "reel_vae": 0.92,
+      "reel_diffusion_sans_echecs": 1.0,
+      "reel_vae_sans_echecs": 0.96
+    },
+    "hole": {
+      "reel_seul": 1.0,
+      "reel_diffusion": 1.0,
+      "reel_vae": 1.0,
+      "reel_diffusion_sans_echecs": 1.0,
+      "reel_vae_sans_echecs": 1.0
+    },
+    "print": {
+      "reel_seul": 1.0,
+      "reel_diffusion": 1.0,
+      "reel_vae": 1.0,
+      "reel_diffusion_sans_echecs": 1.0,
+      "reel_vae_sans_echecs": 1.0
+    }
+  },
+  "test_fausses_alertes": {
+    "reel_seul": 0.05,
+    "reel_diffusion": 0.042,
+    "reel_vae": 0.067,
+    "reel_diffusion_sans_echecs": 0.017,
+    "reel_vae_sans_echecs": 0.033
+  },
+  "diagnostic_synthetiques": [
+    {
+      "lot": "diffusion",
+      "mesure": "controles signales",
+      "crack": 0.07,
+      "cut": 0.08,
+      "hole": 0.03,
+      "print": 0.0
+    },
+    {
+      "lot": "diffusion",
+      "mesure": "defauts detectes",
+      "crack": 1.0,
+      "cut": 0.32,
+      "hole": 0.88,
+      "print": 1.0
+    },
+    {
+      "lot": "vae",
+      "mesure": "controles signales",
+      "crack": 0.64,
+      "cut": 0.17,
+      "hole": 0.37,
+      "print": 0.12
+    },
+    {
+      "lot": "vae",
+      "mesure": "defauts detectes",
+      "crack": 1.0,
+      "cut": 0.37,
+      "hole": 0.85,
+      "print": 0.88
+    }
+  ],
+  "ouvertures_du_test": 2,
+  "environnement": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "gpu": "Tesla T4",
+    "vram_totale_gio": 14.56,
+    "ram_totale_gio": 12.67
+  }
+}

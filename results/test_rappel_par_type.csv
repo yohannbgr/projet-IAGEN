@@ -1,0 +1,5 @@
+defect,reel_seul,reel_diffusion,reel_vae,reel_diffusion_sans_echecs,reel_vae_sans_echecs
+crack,1.0,0.93,0.89,1.0,0.93
+cut,0.96,0.88,0.92,1.0,0.96
+hole,1.0,1.0,1.0,1.0,1.0
+print,1.0,1.0,1.0,1.0,1.0

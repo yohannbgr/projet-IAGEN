@@ -1,0 +1,40 @@
+{
+  "modele": "Qwen/Qwen2.5-1.5B-Instruct",
+  "texte_brut": "Le scénario \"reel_seul\" présente le meilleur rendu avec un AUROC de 0,9993 et des performances élevées en rappel et précision, tandis que le scénario \"reel_diffusion\" offre également une performance satisfaisante mais moins optimale en termes d'AUC. Le scénario \"reel_vae\", quant à lui, affiche des résultats inférieurs en tous points, notamment en rappel et précision, malgré un AUROC plus élevé. [C07, C09, C15]\nLe scénario de diffusion réelle est significativement moins performant que le scénario de diffusion unique dans tous les critères mesurés (AUROC, rappel, précision et F1), avec des différences statistiquement non négligeables pour chacun d'eux. [C11, C12, C13, C14]\nLe scénario \"reel_vae\" présente des différences significatives et non négligeables par rapport au \"reel_seul\", avec des valeurs d'aucune de ces mesures (AUROC, rappel, précision ou F1) situées dans l'intervalle où elles ne sont pas comprises. [C17, C18, C19, C20]\nLe coefficient de variation du F1 est inférieur ou égal à 0,0333 dans tous les scénarios considérés. [C08, C10, C16]",
+  "controle": [
+    {
+      "phrase": "Le scénario \"reel_seul\" a l'AUCO le plus élevé avec une précision de 94,7% et une faible fréquence d'alerte, tandis que le scénario \"reel_diffusion\" suit avec une moyenne de graines légèrement inférieure mais reste dans la zone de performance optimale pour l'AUCO. Le scénario \"reel_vae\", quant à lui, présente une précision encore plus élevée mais augmente significativement la fréquence d'alerte, ce qui peut être considéré comme inacceptable. [C07, C09, C15]",
+      "acceptee": false,
+      "motif": "chiffre absent des constats cités : [94.7]",
+      "a_relire": false,
+      "retenue": false
+    },
+    {
+      "phrase": "Les scénarios de diffusion et de seul sont comparés pour quatre mesures (AUROC, rappel, précision et F1) avec des différences statistiquement significatives dans tous les cas, mais toutes ces différences se situent dans l'intervalle où le null-hypothèse est vraie, indiquant que les résultats ne sont pas suffisamment distincts pour être considérés comme significatifs au seuil de 95%. [C11, C12, C13, C14]",
+      "acceptee": true,
+      "motif": "",
+      "a_relire": true,
+      "retenue": false
+    },
+    {
+      "phrase": "Le scénario \"reel_vae\" présente des différences significatives (au moins -0,02) dans l'AUC, le rappel et la précision par rapport au scénario \"reel_seul\", mais ces différences ne sont pas significatives pour le F1-score. [C17, C18, C19, C20]",
+      "acceptee": true,
+      "motif": "",
+      "a_relire": true,
+      "retenue": false
+    },
+    {
+      "phrase": "Le coefficient de variance du F1 fluctue entre 0,917 et 1,000 selon les scénarios considérés. [C08, C10, C16]",
+      "acceptee": true,
+      "motif": "",
+      "a_relire": false,
+      "retenue": false
+    }
+  ],
+  "validateur": "Yohann Bogaert",
+  "notes": [
+    "Le test a été ouvert deux fois. Le scénario reel_vae a été réentraîné entre les deux : son écart d'AUROC, dont l'intervalle contenait zéro à la première ouverture, ne le contient plus à la seconde. Ce résultat n'est pas robuste.",
+    "Le gain de précision de reel_diffusion_sans_echecs, significatif à la première ouverture, ne l'est plus après correction de la liste des échecs (+0,0353, intervalle contenant zéro).",
+    "La synthèse par Qwen2.5-1.5B-Instruct a ete évaluée puis écartée : aucune phrase retenue après relecture (absence de citations au premier essai, erreurs de sens au second). Une phrase aux chiffres exacts mais au sens faux avait passé le controle automatique."
+  ]
+}
